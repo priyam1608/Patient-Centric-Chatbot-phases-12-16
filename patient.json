@@ -1,0 +1,49 @@
+{
+  "patient_id": "MP001",
+  "name": "Mogli Patel",
+  "age": 62,
+  "gender": "M",
+  "mrn": "MP001",
+  "chief_complaints": [
+    "Heart Failure with Reduced Ejection Fraction (HFrEF)",
+    "Recent Ischemic Stroke",
+    "Chronic Kidney Disease Stage 3B",
+    "Type 2 Diabetes Mellitus",
+    "Atrial Fibrillation"
+  ],
+  "vital_signs": {
+    "blood_pressure": "128/78",
+    "heart_rate": 72,
+    "respiration_rate": 18,
+    "oxygen_saturation": 96,
+    "temperature": 98.6
+  },
+  "lab_results": {
+    "ejection_fraction": "38%",
+    "bnp": 425,
+    "troponin": "normal",
+    "egfr": 35,
+    "creatinine": 1.85,
+    "a1c": 7.2,
+    "potassium": 4.8
+  },
+  "medications": [
+    "Entresto (sacubitril/valsartan)",
+    "Carvedilol",
+    "Spironolactone",
+    "Atorvastatin",
+    "Clopidogrel",
+    "Apixaban",
+    "Metformin"
+  ],
+  "imaging_studies": {
+    "echocardiogram": "EF 38%, mild mitral regurgitation",
+    "mri_brain": "Left MCA territory infarct",
+    "ct_chest": "No acute findings"
+  },
+  "medical_history": {
+    "conditions": ["HFrEF", "Post-ischemic stroke", "CKD Stage 3B", "Type 2 DM", "AFib"],
+    "previous_hospitalizations": ["Acute decompensated heart failure", "Acute ischemic stroke"],
+    "surgeries": []
+  }
+}

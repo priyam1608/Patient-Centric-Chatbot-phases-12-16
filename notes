@@ -1,0 +1,7 @@
+🚀 How It Works Now
+Start Session: Loads Mogli Patel's data from patient.json
+Phase Progression: Each phase calls Gemini AI with phase-specific prompts
+User Interaction: Suggested questions or chat input triggers LLM processing
+Automatic Completion: Phases complete when required fields are populated by LLM
+Output Display: Structured results shown in expandable JSON format
+Phase Advancement: Automatically moves to next phase after completion
