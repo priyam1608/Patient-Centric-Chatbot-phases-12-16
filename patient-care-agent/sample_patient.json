@@ -1,0 +1,139 @@
+{
+  "patient_id": "MP001",
+  "name": "Mogli Patel",
+  "age": 62,
+  "gender": "M",
+  "mrn": "MP001",
+  "chief_complaints": [
+    "Heart Failure with Reduced Ejection Fraction (HFrEF)",
+    "Recent Ischemic Stroke",
+    "Chronic Kidney Disease Stage 3B",
+    "Type 2 Diabetes Mellitus",
+    "Atrial Fibrillation"
+  ],
+  "vital_signs": {
+    "blood_pressure": "128/78",
+    "heart_rate": 72,
+    "respiration_rate": 18,
+    "oxygen_saturation": 96,
+    "temperature": 98.6
+  },
+  "lab_results": {
+    "ejection_fraction": "38%",
+    "bnp": 425,
+    "troponin": "normal",
+    "egfr": 35,
+    "creatinine": 1.85,
+    "a1c": 7.2,
+    "potassium": 4.8,
+    "bun": 28,
+    "glucose_fasting": 145,
+    "total_cholesterol": 180,
+    "ldl": 98,
+    "hdl": 38,
+    "triglycerides": 155
+  },
+  "medications": [
+    {
+      "name": "Entresto",
+      "dose": "24/26 mg",
+      "frequency": "BID",
+      "indication": "Heart Failure"
+    },
+    {
+      "name": "Carvedilol",
+      "dose": "3.125 mg",
+      "frequency": "BID",
+      "indication": "Heart Failure, Hypertension"
+    },
+    {
+      "name": "Spironolactone",
+      "dose": "12.5 mg",
+      "frequency": "Daily",
+      "indication": "Heart Failure"
+    },
+    {
+      "name": "Atorvastatin",
+      "dose": "40 mg",
+      "frequency": "Daily",
+      "indication": "Hyperlipidemia"
+    },
+    {
+      "name": "Clopidogrel",
+      "dose": "75 mg",
+      "frequency": "Daily",
+      "indication": "CAD, Stroke Prevention"
+    },
+    {
+      "name": "Apixaban",
+      "dose": "5 mg",
+      "frequency": "BID",
+      "indication": "Atrial Fibrillation, Stroke Prevention"
+    },
+    {
+      "name": "Metformin",
+      "dose": "500 mg",
+      "frequency": "BID",
+      "indication": "Type 2 Diabetes"
+    }
+  ],
+  "imaging_studies": {
+    "echocardiogram": {
+      "ejection_fraction": "38%",
+      "findings": "Mild mitral regurgitation, left ventricular dilatation",
+      "date": "2024-03-01"
+    },
+    "mri_brain": {
+      "findings": "Left MCA territory infarct, acute phase",
+      "size": "moderate",
+      "location": "Left middle cerebral artery distribution",
+      "date": "2024-02-28"
+    },
+    "ct_chest": {
+      "findings": "No acute findings",
+      "date": "2024-02-28"
+    }
+  },
+  "medical_history": {
+    "conditions": [
+      "HFrEF",
+      "Post-ischemic stroke (acute phase)",
+      "CKD Stage 3B",
+      "Type 2 DM",
+      "AFib (paroxysmal)",
+      "Hyperlipidemia",
+      "Hypertension"
+    ],
+    "previous_hospitalizations": [
+      {
+        "reason": "Acute decompensated heart failure",
+        "date": "2024-01-15",
+        "duration": "3 days"
+      },
+      {
+        "reason": "Acute ischemic stroke",
+        "date": "2024-02-28",
+        "duration": "5 days (ongoing acute phase)"
+      }
+    ],
+    "surgeries": []
+  },
+  "allergies": [
+    {
+      "allergen": "Penicillin",
+      "reaction": "Rash",
+      "severity": "mild"
+    }
+  ],
+  "social_history": {
+    "smoking": "Former smoker (quit 5 years ago)",
+    "alcohol": "Occasional",
+    "occupation": "Retired",
+    "living_situation": "Lives with spouse"
+  },
+  "family_history": {
+    "mother": "Hypertension",
+    "father": "Coronary artery disease, Type 2 DM",
+    "siblings": "No major illnesses"
+  }
+}

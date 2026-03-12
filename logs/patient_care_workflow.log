@@ -1,0 +1,320 @@
+2026-03-07 00:00:17,982 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:27,829 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:27,830 - backend.logging - INFO - Phase phase12 completed. Moving to phase13
+2026-03-07 00:00:27,876 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:37,587 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:37,587 - backend.logging - INFO - Phase phase13 completed. Moving to phase14
+2026-03-07 00:00:37,593 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:48,874 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:48,874 - backend.logging - INFO - Phase phase14 completed. Moving to phase15
+2026-03-07 00:00:49,117 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:52,777 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:52,777 - backend.logging - INFO - Phase phase15 completed. Moving to phase16
+2026-03-07 00:00:52,780 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:54,602 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:00:54,602 - backend.logging - INFO - Phase phase16 completed. Moving to completed
+2026-03-07 00:00:54,604 - backend.logging - INFO - State dc0af0c1-5759-46d5-a450-8e32099b46c6 saved
+2026-03-07 00:01:04,113 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:07,038 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:07,038 - backend.logging - INFO - Phase phase12 completed. Moving to phase13
+2026-03-07 00:02:07,040 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:12,067 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:12,067 - backend.logging - INFO - Phase phase13 completed. Moving to phase14
+2026-03-07 00:02:12,069 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:21,767 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:21,768 - backend.logging - INFO - Phase phase14 completed. Moving to phase15
+2026-03-07 00:02:21,769 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:23,687 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:23,688 - backend.logging - INFO - Phase phase15 completed. Moving to phase16
+2026-03-07 00:02:23,690 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:25,032 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:25,033 - backend.logging - INFO - Phase phase16 completed. Moving to completed
+2026-03-07 00:02:25,035 - backend.logging - INFO - State a3255bcc-2ee1-41c7-a794-72b2dc9ca588 saved
+2026-03-07 00:02:33,232 - backend.logging - INFO - State d11f0203-e6e8-4138-848a-b873be40517f saved
+2026-03-07 12:49:56,564 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:47,029 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:48,444 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:48,519 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:48,519 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:48,562 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:48,629 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:48,778 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:48,778 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:48,778 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:48,782 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:48,862 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:49,097 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:49,097 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:49,097 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:49,102 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:49,191 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:49,407 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:49,408 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:49,408 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:49,411 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:49,497 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:49,646 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:49,646 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:49,646 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:49,653 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:49,748 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:50,044 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:50,044 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:50,044 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:50,211 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:50,335 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:50,458 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:50,459 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:50,459 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:50,462 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:50,557 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:50,793 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:50,794 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:50,795 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:50,797 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:50,888 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:51,029 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:51,043 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:51,043 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:51,046 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:51,160 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:51,352 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:51,353 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:51,353 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:51,432 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:51,533 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:51,665 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:51,666 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:51,666 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:51,668 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:51,771 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:51,994 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:51,994 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:51,994 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:52,001 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:52,084 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:52,266 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:52,267 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:52,267 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:52,269 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:52,362 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:52,625 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:52,626 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:52,626 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:52,629 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:52,740 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:52,873 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:52,874 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:52,875 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:52,877 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:52,991 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:53,165 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:53,165 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:53,165 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:53,443 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:53,541 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:53,658 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:53,660 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:53,660 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:54,094 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:54,190 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:54,593 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:54,593 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:54,593 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:54,733 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:54,833 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:54,945 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:54,945 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:54,945 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:54,955 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:55,060 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:55,290 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:55,290 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:55,290 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:55,290 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:55,417 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:55,538 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:55,539 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:55,539 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:55,542 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:50:55,641 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:50:55,863 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2-flash-lite:generateContent "HTTP/1.1 404 Not Found"
+2026-03-07 12:50:55,863 - backend.logging - ERROR - Gemini API error: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2-flash-lite is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-03-07 12:50:55,863 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:50:55,871 - backend.logging - INFO - State 98961af3-ac61-4032-a871-fef2c4b6cf45 saved
+2026-03-07 12:58:02,082 - backend.logging - INFO - State 68cb2028-91ae-428c-9f08-beb57f166f8c saved
+2026-03-07 12:58:10,189 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:58:15,746 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 12:58:15,833 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:58:15,852 - backend.logging - INFO - State 68cb2028-91ae-428c-9f08-beb57f166f8c saved
+2026-03-07 12:58:15,932 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:58:22,279 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 12:58:22,291 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 12:58:22,307 - backend.logging - INFO - State 68cb2028-91ae-428c-9f08-beb57f166f8c saved
+2026-03-07 12:58:22,412 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 12:58:28,893 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 12:58:28,897 - backend.logging - ERROR - Error processing input in phase phase12: Phase12DiagnosticSynthesisAgent.apply_llm_result() missing 1 required positional argument: 'user_input'
+2026-03-07 13:06:22,749 - backend.logging - INFO - State b7277d96-2f33-4789-9aca-a627af3036e6 saved
+2026-03-07 13:06:32,583 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:07:08,917 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:07:09,016 - backend.logging - INFO - State b7277d96-2f33-4789-9aca-a627af3036e6 saved
+2026-03-07 13:07:39,794 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:08:17,931 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:08:17,938 - backend.logging - INFO - State b7277d96-2f33-4789-9aca-a627af3036e6 saved
+2026-03-07 13:08:46,674 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:08:54,216 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:08:54,222 - backend.logging - INFO - State b7277d96-2f33-4789-9aca-a627af3036e6 saved
+2026-03-07 13:09:29,060 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:09:53,192 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:09:53,205 - backend.logging - INFO - State b7277d96-2f33-4789-9aca-a627af3036e6 saved
+2026-03-07 13:10:18,881 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:10:26,718 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:10:26,744 - backend.logging - INFO - State b7277d96-2f33-4789-9aca-a627af3036e6 saved
+2026-03-07 13:16:33,333 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:16:43,688 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:16:53,015 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:16:53,312 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:17:04,874 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:17:08,402 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-03-07 13:17:08,403 - backend.logging - ERROR - Gemini API error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-03-07 13:17:08,406 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:17:39,189 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:17:46,305 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:17:46,311 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:18:01,991 - backend.logging - INFO - Phase phase12 completed. Moving to phase13
+2026-03-07 13:18:01,993 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:18:03,040 - backend.logging - INFO - Phase phase13 completed. Moving to phase14
+2026-03-07 13:18:03,042 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:18:04,122 - backend.logging - INFO - Phase phase14 completed. Moving to phase15
+2026-03-07 13:18:04,124 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:18:05,107 - backend.logging - INFO - Phase phase15 completed. Moving to phase16
+2026-03-07 13:18:05,109 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:18:15,782 - backend.logging - INFO - Phase phase16 completed. Moving to completed
+2026-03-07 13:18:15,785 - backend.logging - INFO - State 14f0a9f1-5b40-427c-9574-5ced98d66ee6 saved
+2026-03-07 13:24:54,931 - backend.logging - INFO - State d9910388-82bb-4ef4-b3b0-a57bd31bf16d saved
+2026-03-07 13:25:16,268 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:25:21,838 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:25:23,246 - backend.logging - INFO - State d9910388-82bb-4ef4-b3b0-a57bd31bf16d saved
+2026-03-07 13:25:30,170 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:25:33,401 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-03-07 13:25:33,402 - backend.logging - ERROR - Gemini API error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-03-07 13:25:33,404 - backend.logging - INFO - State d9910388-82bb-4ef4-b3b0-a57bd31bf16d saved
+2026-03-07 13:25:38,413 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 13:25:45,108 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 13:25:45,113 - backend.logging - INFO - State d9910388-82bb-4ef4-b3b0-a57bd31bf16d saved
+2026-03-07 13:25:52,910 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 13:25:52,910 - backend.logging - INFO - State d9910388-82bb-4ef4-b3b0-a57bd31bf16d saved
+2026-03-07 13:27:43,325 - backend.logging - INFO - State 5e2f91a1-f91b-41fe-8c6c-6053b65a8feb saved
+2026-03-07 13:27:58,921 - backend.logging - INFO - Advanced to phase phase13
+2026-03-07 13:27:58,924 - backend.logging - INFO - State 5e2f91a1-f91b-41fe-8c6c-6053b65a8feb saved
+2026-03-07 13:27:59,895 - backend.logging - INFO - Advanced to phase phase14
+2026-03-07 13:27:59,897 - backend.logging - INFO - State 5e2f91a1-f91b-41fe-8c6c-6053b65a8feb saved
+2026-03-07 13:28:00,805 - backend.logging - INFO - Advanced to phase phase15
+2026-03-07 13:28:00,808 - backend.logging - INFO - State 5e2f91a1-f91b-41fe-8c6c-6053b65a8feb saved
+2026-03-07 13:28:01,693 - backend.logging - INFO - Advanced to phase phase16
+2026-03-07 13:28:01,695 - backend.logging - INFO - State 5e2f91a1-f91b-41fe-8c6c-6053b65a8feb saved
+2026-03-07 13:35:15,680 - backend.logging - INFO - State b7caa604-6b39-424f-9ad3-bdc1d2536056 saved
+2026-03-07 13:35:25,800 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 13:35:25,802 - backend.logging - INFO - State b7caa604-6b39-424f-9ad3-bdc1d2536056 saved
+2026-03-07 13:41:17,154 - backend.logging - INFO - State 5b6c8479-fef0-4e27-b1f4-613013ac63f3 saved
+2026-03-07 13:41:23,544 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 13:41:23,546 - backend.logging - INFO - State 5b6c8479-fef0-4e27-b1f4-613013ac63f3 saved
+2026-03-07 13:48:19,330 - backend.logging - INFO - State 1676e9ba-5716-4b27-b99a-107ba70af9eb saved
+2026-03-07 13:48:24,334 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 13:48:24,336 - backend.logging - INFO - State 1676e9ba-5716-4b27-b99a-107ba70af9eb saved
+2026-03-07 13:51:16,837 - backend.logging - INFO - State 0bce99a2-7820-42b4-b22f-2f8cd7083945 saved
+2026-03-07 13:51:27,892 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 13:51:27,894 - backend.logging - INFO - State 0bce99a2-7820-42b4-b22f-2f8cd7083945 saved
+2026-03-07 13:58:10,913 - backend.logging - INFO - State 2d1135bd-184c-40e4-a153-29e6bcdf99ab saved
+2026-03-07 13:58:21,106 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 13:58:21,108 - backend.logging - INFO - State 2d1135bd-184c-40e4-a153-29e6bcdf99ab saved
+2026-03-07 14:04:44,547 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:04:59,665 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:05:05,503 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:05:05,753 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:05:12,850 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:05:20,655 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:05:20,663 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:05:26,886 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 14:05:26,888 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:05:32,686 - backend.logging - INFO - Advanced to phase phase13
+2026-03-07 14:05:32,688 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:05:52,272 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:06:04,647 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:06:04,654 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:06:17,185 - backend.logging - INFO - Phase phase13 completed.
+2026-03-07 14:06:17,186 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:06:20,815 - backend.logging - INFO - Advanced to phase phase14
+2026-03-07 14:06:20,818 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:06:39,136 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:06:46,891 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:06:46,904 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:07:03,296 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:07:12,746 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:07:12,754 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:07:31,038 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:07:41,313 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:07:41,319 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:08:11,737 - backend.logging - INFO - Phase phase14 completed.
+2026-03-07 14:08:11,741 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:08:15,796 - backend.logging - INFO - Advanced to phase phase15
+2026-03-07 14:08:15,809 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:08:22,776 - backend.logging - INFO - Phase phase15 completed.
+2026-03-07 14:08:22,780 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:08:25,806 - backend.logging - INFO - Advanced to phase phase16
+2026-03-07 14:08:25,809 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:08:36,624 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:08:49,126 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:08:49,132 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:09:08,027 - backend.logging - INFO - Phase phase16 completed.
+2026-03-07 14:09:08,043 - backend.logging - INFO - State d169309d-de9e-4bd4-b5e3-3292d281152a saved
+2026-03-07 14:57:31,331 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 14:58:05,231 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:58:34,150 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:58:34,427 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 14:59:02,080 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:59:23,404 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:59:23,414 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 14:59:31,741 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 14:59:42,021 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 14:59:42,037 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 14:59:56,825 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 15:00:03,697 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 15:00:03,706 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:00:20,237 - backend.logging - INFO - Phase phase12 completed.
+2026-03-07 15:00:20,991 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:00:31,592 - backend.logging - INFO - Advanced to phase phase13
+2026-03-07 15:00:31,596 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:00:44,839 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 15:01:05,899 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 15:01:05,913 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:01:28,197 - backend.logging - INFO - Phase phase13 completed.
+2026-03-07 15:01:28,203 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:01:36,753 - backend.logging - INFO - Advanced to phase phase14
+2026-03-07 15:01:36,756 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:01:49,479 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 15:02:07,137 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 15:02:07,150 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:02:53,041 - backend.logging - INFO - Phase phase14 completed.
+2026-03-07 15:02:53,045 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:03:06,306 - backend.logging - INFO - Advanced to phase phase15
+2026-03-07 15:03:06,309 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:03:16,069 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 15:03:22,876 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 15:03:22,888 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:03:47,099 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-07 15:03:55,443 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-07 15:03:55,644 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:04:13,262 - backend.logging - INFO - Phase phase15 completed.
+2026-03-07 15:04:13,266 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:04:18,003 - backend.logging - INFO - Advanced to phase phase16
+2026-03-07 15:04:18,005 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-07 15:04:38,546 - backend.logging - INFO - Phase phase16 completed.
+2026-03-07 15:04:38,552 - backend.logging - INFO - State 349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6 saved
+2026-03-08 12:51:38,378 - backend.logging - INFO - State 4e7a7507-d677-41f3-87ba-cd059fc426a3 saved
+2026-03-08 12:51:50,862 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-08 12:51:58,047 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-08 12:51:58,388 - backend.logging - INFO - State 4e7a7507-d677-41f3-87ba-cd059fc426a3 saved
+2026-03-08 12:52:40,225 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-03-08 12:52:46,684 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-03-08 12:52:46,714 - backend.logging - INFO - State 4e7a7507-d677-41f3-87ba-cd059fc426a3 saved

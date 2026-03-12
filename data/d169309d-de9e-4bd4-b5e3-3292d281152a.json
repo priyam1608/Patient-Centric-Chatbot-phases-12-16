@@ -1,0 +1,283 @@
+{
+  "state_id": "d169309d-de9e-4bd4-b5e3-3292d281152a",
+  "current_phase": "phase16",
+  "completed_phases": [
+    "phase12",
+    "phase13",
+    "phase14",
+    "phase15",
+    "phase16"
+  ],
+  "patient_profile": {
+    "patient_id": "MP001",
+    "name": "Mogli Patel",
+    "age": 62,
+    "gender": "M",
+    "mrn": "MP001"
+  },
+  "clinical_data": {},
+  "phase_outputs": {
+    "phase12": {
+      "response": "Based on the clinical profile of Mogli Patel, the disease interactions represent a high-complexity **Cardiorenal-Metabolic-Neurological feedback loop**. The interactions are categorized below:\n\n### 1. Cardiorenal Interaction (Type 2 Cardiorenal Syndrome)\n*   **Mechanism:** Chronic HFrEF (EF 38%) leads to reduced renal perfusion and chronic venous congestion. This accelerates the progression of CKD Stage 3B.\n*   **Therapeutic Conflict:** The patient is on full GDMT (Entresto, Spironolactone). While these are life-saving for HFrEF, they pose a risk for hyperkalemia and acute-on-chronic kidney injury given the eGFR of 35. \n*   **Current Status:** Stable (K 4.8, Cr 1.85), but requires frequent monitoring.\n\n### 2. Thromboembolic Axis (AFib & Stroke)\n*   **Mechanism:** AFib likely served as the embolic source for the Left MCA ischemic stroke. \n*   **Interaction with CKD:** Anticoagulation management is complicated by CKD Stage 3B. Reduced renal clearance increases the risk of bleeding with certain DOACs, necessitating precise dosing or transition to Warfarin.\n*   **Interaction with HFrEF:** AFib reduces \"atrial kick,\" further decreasing cardiac output and worsening HFrEF symptoms.\n\n### 3. Metabolic-Vascular Interaction (",
+      "findings": {
+        "primary_diagnosis": "Multi-morbid chronic disease: HFrEF, Post-ischemic stroke, CKD Stage 3B, Type 2 DM",
+        "diagnostic_confidence": 95,
+        "affected_systems": [
+          "Cardiovascular",
+          "Neurological",
+          "Renal",
+          "Metabolic"
+        ],
+        "disease_interactions": 4,
+        "complexity_category": "High",
+        "complexity_score": 85,
+        "differential_diagnoses": [
+          "Cardiorenal syndrome Type 2",
+          "Cardioembolic vs atherosclerotic stroke etiology",
+          "Medication-induced kidney injury (ruled out)"
+        ]
+      },
+      "phase_completed": false
+    },
+    "phase13": {
+      "response": "```json\n{\n    \"risk_models\": [\n        {\n            \"model_name\": \"LACE Index\",\n            \"risk_type\": \"30-day Readmission\",\n            \"score\": 14,\n            \"category\": \"HIGH\",\n            \"alert\": \"High probability of unplanned readmission within 30 days.\",\n            \"",
+      "risk_models": [
+        {
+          "model": "LACE Index",
+          "risk_type": "30-day Readmission",
+          "score": 35,
+          "category": "HIGH",
+          "alert": "Close follow-up within 7 days required",
+          "recommendation": "Daily monitoring calls for first week"
+        },
+        {
+          "model": "Seattle HF Model",
+          "risk_type": "1-yr Mortality",
+          "score": 15,
+          "category": "MODERATE",
+          "alert": "Maintain current GDMT",
+          "recommendation": "Continue optimal medical therapy"
+        },
+        {
+          "model": "H2FPEF Score",
+          "risk_type": "HF Decompensation",
+          "score": 25,
+          "category": "MODERATE",
+          "alert": "Daily weights critical",
+          "recommendation": "Weight gain > 2-3 lbs \u2192 contact clinic"
+        },
+        {
+          "model": "CHA2DS2-VASc",
+          "risk_type": "Recurrent Stroke",
+          "score": 18,
+          "category": "MODERATE",
+          "alert": "Maintain anticoagulation",
+          "recommendation": "Continue Apixaban, monitor INR if applicable"
+        },
+        {
+          "model": "KFRE",
+          "risk_type": "CKD Progression",
+          "score": 30,
+          "category": "MODERATE",
+          "alert": "Avoid NSAIDs",
+          "recommendation": "Protect renal function - ACE-I/ARB optimization"
+        },
+        {
+          "model": "STEADI",
+          "risk_type": "Falls Risk",
+          "score": 40,
+          "category": "HIGH",
+          "alert": "PT evaluation recommended",
+          "recommendation": "Physical therapy 2x/week minimum"
+        },
+        {
+          "model": "HAS-BLED",
+          "risk_type": "Bleeding Risk",
+          "score": 45,
+          "category": "HIGH",
+          "alert": "GI prophylaxis consideration",
+          "recommendation": "Consider PPI for GI protection"
+        }
+      ],
+      "overall_risk": "HIGH",
+      "top_3_risks": [
+        "Bleeding (45)",
+        "Falls (40)",
+        "Readmission (35)"
+      ],
+      "phase_completed": false
+    },
+    "phase14": {
+      "response": "```json\n{\n    \"guideline_assessments\": [\n        {\n            \"guideline\": \"ACC/AHA HF 2022\",\n            \"domain\": \"Heart Failure\",\n            \"compliance\": 75,\n            \"findings\": [\n                \"Patient has HFrEF (LVEF 35%).\",\n                \"Currently prescribed Beta-blocker and ACE inhibitor.\",\n                \"Missing Mineralocorticoid Receptor Antagonist (MRA) and SGLT2 inhibitor.\"\n            ],\n            \"recommendations\": [\n                \"Initiate SGLT2 inhibitor (e.g., Dapagliflozin or Empagliflozin) regardless of diabetes status to reduce HF hospitalization.\",\n                \"Consider transition from ACE inhibitor to ARNI (Sacubitril/Valsartan) for further mortality benefit.\",\n                \"Evaluate for MRA initiation if potassium and renal function allow.\"\n            ]\n        },\n        {\n            \"guideline\": \"AHA/ASA Stroke 2021\",\n            \"domain\": \"Stroke Prevention\",\n            \"compliance\": 90,\n            \"findings\": [\n                \"History of ischemic stroke.\",\n                \"Prescribed high-intensity statin (Atorvastatin 40mg).\",\n                \"Blood pressure currently 132/82 mmHg.\"\n            ],\n            \"recommendations\": [\n                \"Optimize blood pressure to target <130/80 mmHg per 2021 guidelines.\",\n                \"Ensure adherence to antiplatelet therapy (Aspirin or Clopidogrel).\"\n            ]\n        ",
+      "guideline_assessments": [
+        {
+          "guideline": "ACC/AHA Heart Failure Guidelines 2022",
+          "domain": "Heart Failure",
+          "compliance": 95,
+          "findings": [
+            "Full GDMT on board (ACEI/ARB, beta-blocker, MRA)",
+            "EF 38% - within range for GDMT initiation",
+            "ICD eligibility review needed if EF remains \u226435%"
+          ],
+          "recommendations": [
+            "Continue current GDMT regimen",
+            "Reassess EF in 3-6 months",
+            "Consider ICD evaluation if EF <35%"
+          ]
+        },
+        {
+          "guideline": "AHA/ASA Stroke Prevention Guidelines 2021",
+          "domain": "Stroke Prevention",
+          "compliance": 100,
+          "findings": [
+            "On appropriate anticoagulation (Apixaban)",
+            "AFib paroxysmal - anticoagulation indicated",
+            "All acute stroke protocols completed"
+          ],
+          "recommendations": [
+            "Continue Apixaban for AFib-related thromboembolism prevention",
+            "Monitor for additional stroke risk factors",
+            "Consider carotid imaging if not recently done"
+          ]
+        },
+        {
+          "guideline": "KDIGO CKD Guidelines 2024",
+          "domain": "Kidney Protection",
+          "compliance": 100,
+          "findings": [
+            "On ACE-I/ARB equivalent (Entresto = ARNi)",
+            "eGFR 35 - Stage 3B CKD appropriate for current therapy",
+            "No contraindications to current renoprotective therapy"
+          ],
+          "recommendations": [
+            "Continue renoprotective therapy",
+            "Monitor eGFR and potassium quarterly",
+            "Avoid NSAIDs and nephrotoxic agents"
+          ]
+        },
+        {
+          "guideline": "ADA Diabetes Guidelines 2024",
+          "domain": "Diabetes Management",
+          "compliance": 95,
+          "findings": [
+            "A1c 7.2% - good glycemic control",
+            "Currently on Metformin",
+            "Renal function stable on current regimen"
+          ],
+          "recommendations": [
+            "At goal A1c target",
+            "Consider GLP-1 RA for HF cardioprotection given HF",
+            "Continue current diabetes regimen with caution regarding renal function"
+          ]
+        }
+      ],
+      "overall_compliance": "EXCELLENT (97.5%)",
+      "critical_alerts": [
+        "ICD evaluation if EF \u226435%",
+        "Consider GLP-1 RA for HF cardioprotection"
+      ],
+      "phase_completed": false
+    },
+    "phase15": {},
+    "phase16": {
+      "response": "```json\n{\n    \"care_plan\": {\n        \"patient_id\": \"MP001\",\n        \"plan_date\": \"2024-03-06\",\n        \"problems\": [\n            {\n                \"problem\": \"HFrEF (Heart Failure with reduced Ejection Fraction)\",\n                \"goal\": \"Stabilize Ejection Fraction, improve NYHA functional class, and prevent hospital readmission.\",\n                \"interventions\": [\n                    \"Titrate GDMT (ARNI, Beta-blocker, MRA, SGLT2i) to target doses\",\n                    \"Daily morning weights after voiding\",\n                    \"Restrict dietary sodium to <2,000mg per day\",\n                    \"Fluid restriction of 2L per day\"\n                ],\n                \"monitoring\": [\n                    \"BNP/NT-proBNP levels monthly\",\n                    \"Echocardiogram every 3-6 months to assess EF recovery\",\n                    \"Daily weight log review (notify clinic if >3lbs gain in 24h or >5lbs in a week)\"\n                ]\n            },\n            {",
+      "care_plan": {
+        "patient_id": "MP001",
+        "patient_name": "Mogli Patel",
+        "plan_date": "2026-03-07",
+        "care_team_lead": "Dr. Sarah Chen, MD",
+        "problems": []
+      },
+      "plan_summary": "```json\n{\n    \"care_plan\": {\n        \"patient_id\": \"MP001\",\n        \"plan_date\": \"2024-03-06\",\n        \"problems\": [\n            {\n                \"problem\": \"HFrEF (Heart Failure with reduced Ejection Fraction)\",\n                \"goal\": \"Stabilize Ejection Fraction, improve NYHA functional class, and prevent hospital readmission.\",\n                \"interventions\": [\n                    \"Titrate GDMT (ARNI, Beta-blocker, MRA, SGLT2i) to target doses\",\n                    \"Daily morning weights after voiding\",\n                    \"Restrict dietary sodium to <2,000mg per day\",\n                    \"Fluid restriction of 2L per day\"\n                ],\n                \"monitoring\": [\n                    \"BNP/NT-proBNP levels monthly\",\n                    \"Echocardiogram every 3-6 months to assess EF recovery\",\n                    \"Daily weight log review (notify clinic if >3lbs gain in 24h or >5lbs in a week)\"\n                ]\n            },\n            {",
+      "phase_completed": false
+    }
+  },
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:04:59.633654"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"primary_diagnosis\": \"Heart Failure with reduced Ejection Fraction (HFrEF) in the setting of Cardiorenal-Metabolic Syndrome\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\"\n}\n```",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:05:05.753831"
+    },
+    {
+      "role": "user",
+      "content": "Assess disease interactions",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:05:12.850830"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the clinical profile of Mogli Patel, the disease interactions represent a high-complexity **Cardiorenal-Metabolic-Neurological feedback loop**. The interactions are categorized below:\n\n### 1. Cardiorenal Interaction (Type 2 Cardiorenal Syndrome)\n*   **Mechanism:** Chronic HFrEF (EF 38%) leads to reduced renal perfusion and chronic venous congestion. This accelerates the progression of CKD Stage 3B.\n*   **Therapeutic Conflict:** The patient is on full GDMT (Entresto, Spironolactone). While these are life-saving for HFrEF, they pose a risk for hyperkalemia and acute-on-chronic kidney injury given the eGFR of 35. \n*   **Current Status:** Stable (K 4.8, Cr 1.85), but requires frequent monitoring.\n\n### 2. Thromboembolic Axis (AFib & Stroke)\n*   **Mechanism:** AFib likely served as the embolic source for the Left MCA ischemic stroke. \n*   **Interaction with CKD:** Anticoagulation management is complicated by CKD Stage 3B. Reduced renal clearance increases the risk of bleeding with certain DOACs, necessitating precise dosing or transition to Warfarin.\n*   **Interaction with HFrEF:** AFib reduces \"atrial kick,\" further decreasing cardiac output and worsening HFrEF symptoms.\n\n### 3. Metabolic-Vascular Interaction (",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:05:20.660840"
+    },
+    {
+      "role": "user",
+      "content": "Calculate mortality risk",
+      "phase": "phase13",
+      "timestamp": "2026-03-07T14:05:52.272793"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"risk_models\": [\n        {\n            \"model_name\": \"LACE Index\",\n            \"risk_type\": \"30-day Readmission\",\n            \"score\": 14,\n            \"category\": \"HIGH\",\n            \"alert\": \"High probability of unplanned readmission within 30 days.\",\n            \"",
+      "phase": "phase13",
+      "timestamp": "2026-03-07T14:06:04.647849"
+    },
+    {
+      "role": "user",
+      "content": "Evaluate AHA/ASA stroke guidelines",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T14:06:39.136880"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"guideline_assessments\": [\n        {\n            \"guideline\": \"AHA/ASA Stroke 2021\",\n            \"domain",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T14:06:46.891638"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T14:07:03.296315"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello. I am ready to perform the clinical decision support assessment for **Mogli Patel**. \n\nTo provide an accurate evaluation of compliance with the ACC/AHA HF 202",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T14:07:12.750609"
+    },
+    {
+      "role": "user",
+      "content": "tell me about myself",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T14:07:31.038477"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"guideline_assessments\": [\n        {\n            \"guideline\": \"ACC/AHA HF 2022\",\n            \"domain\": \"Heart Failure\",\n            \"compliance\": 75,\n            \"findings\": [\n                \"Patient has HFrEF (LVEF 35%).\",\n                \"Currently prescribed Beta-blocker and ACE inhibitor.\",\n                \"Missing Mineralocorticoid Receptor Antagonist (MRA) and SGLT2 inhibitor.\"\n            ],\n            \"recommendations\": [\n                \"Initiate SGLT2 inhibitor (e.g., Dapagliflozin or Empagliflozin) regardless of diabetes status to reduce HF hospitalization.\",\n                \"Consider transition from ACE inhibitor to ARNI (Sacubitril/Valsartan) for further mortality benefit.\",\n                \"Evaluate for MRA initiation if potassium and renal function allow.\"\n            ]\n        },\n        {\n            \"guideline\": \"AHA/ASA Stroke 2021\",\n            \"domain\": \"Stroke Prevention\",\n            \"compliance\": 90,\n            \"findings\": [\n                \"History of ischemic stroke.\",\n                \"Prescribed high-intensity statin (Atorvastatin 40mg).\",\n                \"Blood pressure currently 132/82 mmHg.\"\n            ],\n            \"recommendations\": [\n                \"Optimize blood pressure to target <130/80 mmHg per 2021 guidelines.\",\n                \"Ensure adherence to antiplatelet therapy (Aspirin or Clopidogrel).\"\n            ]\n        ",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T14:07:41.316958"
+    },
+    {
+      "role": "user",
+      "content": "Generate HF care goals",
+      "phase": "phase16",
+      "timestamp": "2026-03-07T14:08:36.623482"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"care_plan\": {\n        \"patient_id\": \"MP001\",\n        \"plan_date\": \"2024-03-06\",\n        \"problems\": [\n            {\n                \"problem\": \"HFrEF (Heart Failure with reduced Ejection Fraction)\",\n                \"goal\": \"Stabilize Ejection Fraction, improve NYHA functional class, and prevent hospital readmission.\",\n                \"interventions\": [\n                    \"Titrate GDMT (ARNI, Beta-blocker, MRA, SGLT2i) to target doses\",\n                    \"Daily morning weights after voiding\",\n                    \"Restrict dietary sodium to <2,000mg per day\",\n                    \"Fluid restriction of 2L per day\"\n                ],\n                \"monitoring\": [\n                    \"BNP/NT-proBNP levels monthly\",\n                    \"Echocardiogram every 3-6 months to assess EF recovery\",\n                    \"Daily weight log review (notify clinic if >3lbs gain in 24h or >5lbs in a week)\"\n                ]\n            },\n            {",
+      "phase": "phase16",
+      "timestamp": "2026-03-07T14:08:49.127570"
+    }
+  ],
+  "created_at": "2026-03-07T14:04:44.508865",
+  "updated_at": "2026-03-07T14:09:08.027024"
+}

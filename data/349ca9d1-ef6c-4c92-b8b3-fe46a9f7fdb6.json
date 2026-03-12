@@ -1,0 +1,370 @@
+{
+  "state_id": "349ca9d1-ef6c-4c92-b8b3-fe46a9f7fdb6",
+  "current_phase": "phase16",
+  "completed_phases": [
+    "phase12",
+    "phase13",
+    "phase14",
+    "phase15",
+    "phase16"
+  ],
+  "patient_profile": {
+    "patient_id": "MP001",
+    "name": "Mogli Patel",
+    "age": 62,
+    "gender": "M",
+    "mrn": "MP001"
+  },
+  "clinical_data": {},
+  "phase_outputs": {
+    "phase12": {
+      "response": "```json\n{\n    \"complexity_score\": 9.0,\n    \"scoring_methodology\": \"Weighted Clinical Complexity Index (0-10 scale)\",\n    \"primary_diagnosis\": \"Heart Failure with Reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2, Permanent Atrial Fibrillation, and History of Ischemic Stroke\",\n    \"diagnostic_confidence\": 95,\n    \"risk_drivers\": [\n        \"Cardiorenal Syndrome: Reciprocal worsening of eGFR (35) and cardiac output (EF 38%) necessitating precise titration of GDMT (Entresto/Spironolactone)\",\n        \"Thromboembolic Burden: High-risk status (CHA\u2082DS\u2082-VASc \u2265 4) due to prior Left MCA stroke and concurrent Atrial Fibrillation\",\n        \"Metabolic Synergy: Type 2 Diabetes accelerating microvascular damage and renal decline\",\n        \"Polypharmacy Management: Balancing anticoagulation for stroke prevention against bleeding risks in the setting of CKD Stage 3B\"\n    ],\n    ",
+      "findings": {
+        "primary_diagnosis": "Multi-morbid chronic disease: HFrEF, Post-ischemic stroke, CKD Stage 3B, Type 2 DM",
+        "diagnostic_confidence": 95,
+        "affected_systems": [
+          "Cardiovascular",
+          "Neurological",
+          "Renal",
+          "Metabolic"
+        ],
+        "disease_interactions": 4,
+        "complexity_category": "High",
+        "complexity_score": 85,
+        "differential_diagnoses": [
+          "Cardiorenal syndrome Type 2",
+          "Cardioembolic vs atherosclerotic stroke etiology",
+          "Medication-induced kidney injury (ruled out)"
+        ]
+      },
+      "phase_completed": false
+    },
+    "phase13": {
+      "response": "```json\n{\n    \"risk_models\": [\n        {\n            \"model_name\": \"LACE Index\",\n            \"risk_type\": \"30-day Read",
+      "risk_models": [
+        {
+          "model": "LACE Index",
+          "risk_type": "30-day Readmission",
+          "score": 35,
+          "category": "HIGH",
+          "alert": "Close follow-up within 7 days required",
+          "recommendation": "Daily monitoring calls for first week"
+        },
+        {
+          "model": "Seattle HF Model",
+          "risk_type": "1-yr Mortality",
+          "score": 15,
+          "category": "MODERATE",
+          "alert": "Maintain current GDMT",
+          "recommendation": "Continue optimal medical therapy"
+        },
+        {
+          "model": "H2FPEF Score",
+          "risk_type": "HF Decompensation",
+          "score": 25,
+          "category": "MODERATE",
+          "alert": "Daily weights critical",
+          "recommendation": "Weight gain > 2-3 lbs \u2192 contact clinic"
+        },
+        {
+          "model": "CHA2DS2-VASc",
+          "risk_type": "Recurrent Stroke",
+          "score": 18,
+          "category": "MODERATE",
+          "alert": "Maintain anticoagulation",
+          "recommendation": "Continue Apixaban, monitor INR if applicable"
+        },
+        {
+          "model": "KFRE",
+          "risk_type": "CKD Progression",
+          "score": 30,
+          "category": "MODERATE",
+          "alert": "Avoid NSAIDs",
+          "recommendation": "Protect renal function - ACE-I/ARB optimization"
+        },
+        {
+          "model": "STEADI",
+          "risk_type": "Falls Risk",
+          "score": 40,
+          "category": "HIGH",
+          "alert": "PT evaluation recommended",
+          "recommendation": "Physical therapy 2x/week minimum"
+        },
+        {
+          "model": "HAS-BLED",
+          "risk_type": "Bleeding Risk",
+          "score": 45,
+          "category": "HIGH",
+          "alert": "GI prophylaxis consideration",
+          "recommendation": "Consider PPI for GI protection"
+        }
+      ],
+      "overall_risk": "HIGH",
+      "top_3_risks": [
+        "Bleeding (45)",
+        "Falls (40)",
+        "Readmission (35)"
+      ],
+      "phase_completed": false
+    },
+    "phase14": {
+      "response": "```json\n{\n    \"guideline_assessments\": [\n        {\n            \"guideline\": \"ACC/AHA HF 2022\",\n            \"domain",
+      "guideline_assessments": [
+        {
+          "guideline": "ACC/AHA Heart Failure Guidelines 2022",
+          "domain": "Heart Failure",
+          "compliance": 95,
+          "findings": [
+            "Full GDMT on board (ACEI/ARB, beta-blocker, MRA)",
+            "EF 38% - within range for GDMT initiation",
+            "ICD eligibility review needed if EF remains \u226435%"
+          ],
+          "recommendations": [
+            "Continue current GDMT regimen",
+            "Reassess EF in 3-6 months",
+            "Consider ICD evaluation if EF <35%"
+          ]
+        },
+        {
+          "guideline": "AHA/ASA Stroke Prevention Guidelines 2021",
+          "domain": "Stroke Prevention",
+          "compliance": 100,
+          "findings": [
+            "On appropriate anticoagulation (Apixaban)",
+            "AFib paroxysmal - anticoagulation indicated",
+            "All acute stroke protocols completed"
+          ],
+          "recommendations": [
+            "Continue Apixaban for AFib-related thromboembolism prevention",
+            "Monitor for additional stroke risk factors",
+            "Consider carotid imaging if not recently done"
+          ]
+        },
+        {
+          "guideline": "KDIGO CKD Guidelines 2024",
+          "domain": "Kidney Protection",
+          "compliance": 100,
+          "findings": [
+            "On ACE-I/ARB equivalent (Entresto = ARNi)",
+            "eGFR 35 - Stage 3B CKD appropriate for current therapy",
+            "No contraindications to current renoprotective therapy"
+          ],
+          "recommendations": [
+            "Continue renoprotective therapy",
+            "Monitor eGFR and potassium quarterly",
+            "Avoid NSAIDs and nephrotoxic agents"
+          ]
+        },
+        {
+          "guideline": "ADA Diabetes Guidelines 2024",
+          "domain": "Diabetes Management",
+          "compliance": 95,
+          "findings": [
+            "A1c 7.2% - good glycemic control",
+            "Currently on Metformin",
+            "Renal function stable on current regimen"
+          ],
+          "recommendations": [
+            "At goal A1c target",
+            "Consider GLP-1 RA for HF cardioprotection given HF",
+            "Continue current diabetes regimen with caution regarding renal function"
+          ]
+        }
+      ],
+      "overall_compliance": "EXCELLENT (97.5%)",
+      "critical_alerts": [
+        "ICD evaluation if EF \u226435%",
+        "Consider GLP-1 RA for HF cardioprotection"
+      ],
+      "phase_completed": false
+    },
+    "phase15": {
+      "response": "{\n    \"care_team\": [\n        {\n            \"name\": \"Dr. Elena Rodriguez\",\n            \"title\": \"Cardiologist\",\n            \"specialty\": \"Advanced Heart Failure\",\n            \"role\": \"Team Lead - Primary clinical oversight and HF management\",\n            \"contact\": \"e.rodriguez@cardiology-associates.med\"\n        },\n        {\n            \"name\": \"Dr. Marcus Thorne\",\n            \"title\": \"Nephrologist\",\n            \"specialty\": \"Chronic Kidney Disease\",\n            \"role\": \"Management of renal function and fluid balance\",\n            \"contact\": \"m.thorne@nephrology-specialists.med\"\n        },\n        {\n            \"name\": \"Dr. Sarah Jenkins\",\n            \"title\": \"Neurologist\",\n            \"specialty\": \"Neuro-rehabilitation\",\n            \"role\": \"Post-stroke recovery and neurological monitoring\",\n            \"contact\": \"s.jenkins@neuro-rehab.med\"\n        },\n        {\n            \"name\": \"Dr. Amit Patel\",\n            \"title\": \"Endocrinologist\",\n            \"specialty\": \"Metabolic Disorders\",\n            \"role\": \"Diabetes management and glycemic control\",\n            \"contact\": \"a.patel@endocrinology-center.med\"\n        },\n        {\n            \"name\": \"Dr. James Wilson\",\n            \"title\": \"Primary Care Physician\",\n            \"specialty\": \"Internal Medicine\",\n            \"",
+      "care_team": [
+        {
+          "name": "Dr. Sarah Chen, MD",
+          "title": "Cardiologist",
+          "specialty": "Heart Failure",
+          "role_in_care": "Team Lead - HF Management & Coordination",
+          "contact": "(555) 123-4567"
+        },
+        {
+          "name": "Dr. James Martinez, MD",
+          "title": "Nephrologist",
+          "specialty": "Nephrology",
+          "role_in_care": "CKD Management & Renal Function Monitoring",
+          "contact": "(555) 234-5678"
+        },
+        {
+          "name": "Dr. Lisa Wong, MD",
+          "title": "Neurologist",
+          "specialty": "Neurology/Stroke",
+          "role_in_care": "Stroke Recovery & Rehabilitation Planning",
+          "contact": "(555) 345-6789"
+        },
+        {
+          "name": "Dr. Michael Kumar, MD",
+          "title": "Endocrinologist",
+          "specialty": "Diabetes & Metabolism",
+          "role_in_care": "Diabetes Optimization & Metabolic Control",
+          "contact": "(555) 456-7890"
+        },
+        {
+          "name": "Dr. Jennifer Lee, MD",
+          "title": "Primary Care Physician",
+          "specialty": "Internal Medicine",
+          "role_in_care": "Overall Patient Coordination & Preventive Care",
+          "contact": "(555) 567-8901"
+        },
+        {
+          "name": "Patricia Johnson, RN",
+          "title": "Nurse Navigator",
+          "specialty": "Care Coordination",
+          "role_in_care": "Patient Advocacy & Education Coordination",
+          "contact": "(555) 678-9012"
+        },
+        {
+          "name": "David Rodriguez, RN",
+          "title": "Care Coordinator",
+          "specialty": "Case Management",
+          "role_in_care": "Appointment Scheduling & System Navigation",
+          "contact": "(555) 789-0123"
+        },
+        {
+          "name": "Rachel Thompson, RD",
+          "title": "Registered Dietitian",
+          "specialty": "Medical Nutrition Therapy",
+          "role_in_care": "Dietary Counseling (heart-healthy, renal diet)",
+          "contact": "(555) 890-1234"
+        },
+        {
+          "name": "Tom Anderson, PT",
+          "title": "Physical Therapist",
+          "specialty": "Rehabilitation",
+          "role_in_care": "Fall Prevention & Mobility Enhancement",
+          "contact": "(555) 901-2345"
+        },
+        {
+          "name": "Susan Williams, PharmD",
+          "title": "Clinical Pharmacist",
+          "specialty": "Medication Management",
+          "role_in_care": "Drug Interaction Review & Dosage Optimization",
+          "contact": "(555) 012-3456"
+        },
+        {
+          "name": "Margaret Smith, LCSW",
+          "title": "Social Worker",
+          "specialty": "Psychosocial Support",
+          "role_in_care": "Mental Health & Social Resource Navigation",
+          "contact": "(555) 123-4568"
+        }
+      ],
+      "team_size": 11,
+      "team_lead": "Dr. Sarah Chen, MD (Cardiologist)",
+      "estimated_monthly_cost": "$8,600",
+      "coordination_plan": "Weekly coordinator meetings, monthly full team reviews, shared EHR access",
+      "phase_completed": false
+    },
+    "phase16": {}
+  },
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:58:04.514038"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"primary_diagnosis\": \"Heart Failure with Reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2 and Permanent Atrial Fibrillation\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\"\n}\n```",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:58:34.407193"
+    },
+    {
+      "role": "user",
+      "content": "Calculate complexity score",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:59:02.079832"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"complexity_score\": 8.8,\n    \"scoring_methodology\": \"Weighted Clinical Complexity Index (0-10 scale)\",\n    \"primary_diagnosis\": \"Heart Failure with Reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2 and Permanent Atrial Fibrillation\",\n    \"diagnostic_confidence\": 95,\n    \"risk_drivers\": [\n        \"Cardiorenal Syndrome: Reciprocal worsening of eGFR (35) and cardiac output (EF 38%)\",\n        \"Thromboembolic Burden: High-risk status due to prior Left MCA stroke and concurrent AFib\",\n        \"Metabolic Synergy: T2",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:59:23.409325"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:59:31.741427"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"primary_diagnosis\": \"Heart Failure with Reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2, Permanent Atrial Fibrillation, and History of Ischemic Stroke\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\"\n}\n```",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:59:42.028429"
+    },
+    {
+      "role": "user",
+      "content": "Calculate complexity score",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T14:59:56.825723"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"complexity_score\": 9.0,\n    \"scoring_methodology\": \"Weighted Clinical Complexity Index (0-10 scale)\",\n    \"primary_diagnosis\": \"Heart Failure with Reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2, Permanent Atrial Fibrillation, and History of Ischemic Stroke\",\n    \"diagnostic_confidence\": 95,\n    \"risk_drivers\": [\n        \"Cardiorenal Syndrome: Reciprocal worsening of eGFR (35) and cardiac output (EF 38%) necessitating precise titration of GDMT (Entresto/Spironolactone)\",\n        \"Thromboembolic Burden: High-risk status (CHA\u2082DS\u2082-VASc \u2265 4) due to prior Left MCA stroke and concurrent Atrial Fibrillation\",\n        \"Metabolic Synergy: Type 2 Diabetes accelerating microvascular damage and renal decline\",\n        \"Polypharmacy Management: Balancing anticoagulation for stroke prevention against bleeding risks in the setting of CKD Stage 3B\"\n    ],\n    ",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T15:00:03.701795"
+    },
+    {
+      "role": "user",
+      "content": "Calculate mortality risk",
+      "phase": "phase13",
+      "timestamp": "2026-03-07T15:00:44.838021"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"risk_models\": [\n        {\n            \"model_name\": \"LACE Index\",\n            \"risk_type\": \"30-day Read",
+      "phase": "phase13",
+      "timestamp": "2026-03-07T15:01:05.906925"
+    },
+    {
+      "role": "user",
+      "content": "Evaluate AHA/ASA stroke guidelines",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T15:01:49.478033"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"guideline_assessments\": [\n        {\n            \"guideline\": \"ACC/AHA HF 2022\",\n            \"domain",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T15:02:07.140880"
+    },
+    {
+      "role": "user",
+      "content": "Identify team lead",
+      "phase": "phase15",
+      "timestamp": "2026-03-07T15:03:16.069006"
+    },
+    {
+      "role": "assistant",
+      "content": "{\n    \"care_team\": [\n        {\n            \"name\": \"Dr. Elena Rodriguez\",\n            \"title\": \"Cardiologist\",\n            \"specialty\": \"Advanced Heart Failure\",\n            \"role\": \"Team Lead - Primary clinical oversight and HF management\",\n            \"contact\": \"e.rodriguez@cardiology-associates.med\"\n        },\n        {\n            \"name\": \"Dr. Marcus Thorne\",\n            \"title\": \"Nephrologist\",\n            \"specialty\": \"Chronic Kidney Disease\",\n            \"role\": \"Management of renal function and fluid balance\",\n            \"contact\": \"m.thorne@nephrology-specialists.med\"\n        },\n        {\n            \"name\": \"Dr. Sarah Jenkins\",\n            \"title\": \"Neurologist\",\n            \"specialty\": \"Neuro-rehabilitation\",\n            \"role\": \"Post-stroke recovery and neurological monitoring\",\n            \"contact\": \"s.jenkins@neuro-rehab.med\"\n        },\n        {\n            \"name\": \"Dr. Amit Patel\",\n            \"title\": \"Endocrinologist\",\n            \"specialty\": \"Metabolic Disorders\",\n            \"role\": \"Diabetes management and glycemic control\",\n            \"contact\": \"a.patel@endocrinology-center.med\"\n        },\n        {\n            \"name\": \"Dr. James Wilson\",\n            \"title\": \"Primary Care Physician\",\n            \"specialty\": \"Internal Medicine\",\n            \"role\": \"General health maintenance and preventative care\",\n            \"contact\": \"j.wilson@city-health.med\"\n        },\n        {\n            \"name\": \"Sarah Miller, RN\",\n            \"title\": \"Nurse Navigator\",\n            \"specialty\": \"Complex Care Coordination\",\n            \"role\": \"Clinical liaison and patient education\",\n            \"contact\": \"s.miller@care-navigation.med\"\n        },\n        {\n            \"name\": \"David Vance\",\n            \"title\": \"Care Coordinator\",\n            \"specialty\": \"Case Management\",\n            \"role\": \"Scheduling, logistics, and administrative support\",\n            \"contact\": \"d.vance@care-navigation.med\"\n        },\n        {\n            \"name\": \"Maria Garcia\",\n            \"title\": \"Registered Dietitian\",\n            \"specialty\": \"Renal and Cardiac Nutrition\",\n            \"role\": \"",
+      "phase": "phase15",
+      "timestamp": "2026-03-07T15:03:22.880852"
+    },
+    {
+      "role": "user",
+      "content": "Recommend care team members",
+      "phase": "phase15",
+      "timestamp": "2026-03-07T15:03:47.098730"
+    },
+    {
+      "role": "assistant",
+      "content": "{\n    \"care_team\": [\n        {\n            \"name\": \"Dr. Elena Rodriguez\",\n            \"title\": \"Cardiologist\",\n            \"specialty\": \"Advanced Heart Failure\",\n            \"role\": \"Team Lead - Primary clinical oversight and HF management\",\n            \"contact\": \"e.rodriguez@cardiology-associates.med\"\n        },\n        {\n            \"name\": \"Dr. Marcus Thorne\",\n            \"title\": \"Nephrologist\",\n            \"specialty\": \"Chronic Kidney Disease\",\n            \"role\": \"Management of renal function and fluid balance\",\n            \"contact\": \"m.thorne@nephrology-specialists.med\"\n        },\n        {\n            \"name\": \"Dr. Sarah Jenkins\",\n            \"title\": \"Neurologist\",\n            \"specialty\": \"Neuro-rehabilitation\",\n            \"role\": \"Post-stroke recovery and neurological monitoring\",\n            \"contact\": \"s.jenkins@neuro-rehab.med\"\n        },\n        {\n            \"name\": \"Dr. Amit Patel\",\n            \"title\": \"Endocrinologist\",\n            \"specialty\": \"Metabolic Disorders\",\n            \"role\": \"Diabetes management and glycemic control\",\n            \"contact\": \"a.patel@endocrinology-center.med\"\n        },\n        {\n            \"name\": \"Dr. James Wilson\",\n            \"title\": \"Primary Care Physician\",\n            \"specialty\": \"Internal Medicine\",\n            \"",
+      "phase": "phase15",
+      "timestamp": "2026-03-07T15:03:55.453274"
+    }
+  ],
+  "created_at": "2026-03-07T14:57:31.330632",
+  "updated_at": "2026-03-07T15:04:38.546393"
+}

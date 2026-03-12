@@ -1,0 +1,288 @@
+{
+  "state_id": "98961af3-ac61-4032-a871-fef2c4b6cf45",
+  "current_phase": "phase12",
+  "completed_phases": [],
+  "patient_profile": {
+    "patient_id": "MP001",
+    "name": "Mogli Patel",
+    "age": 62,
+    "gender": "M",
+    "mrn": "MP001"
+  },
+  "clinical_data": {},
+  "phase_outputs": {
+    "phase12": {},
+    "phase13": {},
+    "phase14": {},
+    "phase15": {},
+    "phase16": {}
+  },
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:46.258219"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:48.519195"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:48.629375"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:48.778370"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:48.862690"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:49.097855"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:49.191077"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:49.408854"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:49.497370"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:49.646266"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:49.748008"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:50.044931"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:50.334897"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:50.459443"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:50.557438"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:50.795554"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:50.888554"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:51.043774"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:51.160689"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:51.353523"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:51.533327"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:51.666074"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:51.771999"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:51.994425"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:52.084333"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:52.267504"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:52.362480"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:52.626211"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:52.740663"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:52.875232"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:52.990662"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:53.165816"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:53.541218"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:53.660415"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:54.190327"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:54.593295"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:54.833819"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:54.945836"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:55.060436"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:55.290935"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:55.417562"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:55.539815"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:55.641674"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:50:55.863459"
+    }
+  ],
+  "created_at": "2026-03-07T12:49:56.563593",
+  "updated_at": "2026-03-07T12:50:55.863459"
+}

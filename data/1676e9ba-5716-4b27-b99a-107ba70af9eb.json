@@ -1,0 +1,25 @@
+{
+  "state_id": "1676e9ba-5716-4b27-b99a-107ba70af9eb",
+  "current_phase": "phase12",
+  "completed_phases": [
+    "phase12"
+  ],
+  "patient_profile": {
+    "patient_id": "MP001",
+    "name": "Mogli Patel",
+    "age": 62,
+    "gender": "M",
+    "mrn": "MP001"
+  },
+  "clinical_data": {},
+  "phase_outputs": {
+    "phase12": {},
+    "phase13": {},
+    "phase14": {},
+    "phase15": {},
+    "phase16": {}
+  },
+  "chat_history": [],
+  "created_at": "2026-03-07T13:48:19.325716",
+  "updated_at": "2026-03-07T13:48:24.333650"
+}

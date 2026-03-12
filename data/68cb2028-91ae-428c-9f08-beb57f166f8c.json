@@ -1,0 +1,48 @@
+{
+  "state_id": "68cb2028-91ae-428c-9f08-beb57f166f8c",
+  "current_phase": "phase12",
+  "completed_phases": [],
+  "patient_profile": {
+    "patient_id": "MP001",
+    "name": "Mogli Patel",
+    "age": 62,
+    "gender": "M",
+    "mrn": "MP001"
+  },
+  "clinical_data": {},
+  "phase_outputs": {
+    "phase12": {},
+    "phase13": {},
+    "phase14": {},
+    "phase15": {},
+    "phase16": {}
+  },
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:58:10.087215"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"primary_diagnosis\": \"Chronic Heart Failure with reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome and Post-Ischemic Stroke\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\"\n}\n```",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:58:15.833361"
+    },
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:58:15.932581"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"primary_diagnosis\": \"Chronic Heart Failure with reduced Ejection Fraction (HFrEF, EF 38%) complicated by Cardiorenal Syndrome Type 2 and Cardioembolic Stroke (Post-Left MCA Infarct)\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\",\n    \"clinical_synthesis\": {\n        \"summary\": \"Mogli Patel presents a complex clinical profile centered on HFrEF and Atrial Fibrillation, which have likely driven secondary complications including a Left MCA stroke and Stage 3B CKD. The elevated BNP (425) and Cr (1.85) indicate a tenuous cardiorenal balance.\",\n        \"differentials\": [\n            \"Acute on Chronic Kidney Injury (vs. stable CKD 3B)\",\n            \"Subclinical Fluid Overload\",\n            \"Recurrent TIA vs. Post-stroke Seizure\"\n        ],\n        \"interaction_map\": {\n            \"cardiorenal_axis\": \"HFrEF-driven low cardiac output exacerbating CKD (eGFR 35); limited diuretic ceiling due to renal function.\",\n            \"cardioembolic_axis\": \"AFib as the primary etiology for the Left MCA infarct; requires careful anticoagulation vs. bleeding risk management.\",\n            \"metabolic_vascular\": \"Type 2 DM (A1c 7.2%) acting as a multiplier for both microvascular (CKD) and macrovascular (Stroke/HF) progression.\",\n            \"pharmacological_tension\": \"GDMT (Entresto/Spironolactone) provides mortality benefit but",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T12:58:22.291042"
+    }
+  ],
+  "created_at": "2026-03-07T12:58:02.012809",
+  "updated_at": "2026-03-07T12:58:22.291042"
+}

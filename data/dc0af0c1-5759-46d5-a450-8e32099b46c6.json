@@ -1,0 +1,493 @@
+{
+  "state_id": "dc0af0c1-5759-46d5-a450-8e32099b46c6",
+  "current_phase": "completed",
+  "completed_phases": [
+    "phase12",
+    "phase13",
+    "phase14",
+    "phase15",
+    "phase16"
+  ],
+  "patient_profile": {
+    "patient_id": "MP001",
+    "name": "Mogli Patel",
+    "age": 62,
+    "gender": "M",
+    "mrn": "MP001"
+  },
+  "clinical_data": {},
+  "phase_outputs": {
+    "phase12": {
+      "response": "Diagnostic synthesis complete. Multi-system complexity identified with 95% confidence.",
+      "findings": {
+        "primary_diagnosis": "Multi-morbid chronic disease: HFrEF, Post-ischemic stroke, CKD Stage 3B, Type 2 DM",
+        "diagnostic_confidence": 95,
+        "affected_systems": [
+          "Cardiovascular",
+          "Neurological",
+          "Renal",
+          "Metabolic"
+        ],
+        "disease_interactions": 4,
+        "complexity_category": "High",
+        "complexity_score": 85,
+        "differential_diagnoses": [
+          "Cardiorenal syndrome Type 2",
+          "Cardioembolic vs atherosclerotic stroke etiology",
+          "Medication-induced kidney injury (ruled out)"
+        ]
+      },
+      "phase_completed": true
+    },
+    "phase13": {
+      "response": "Risk stratification complete. Overall HIGH risk with 3 high-risk areas identified.",
+      "risk_models": [
+        {
+          "model": "LACE Index",
+          "risk_type": "30-day Readmission",
+          "score": 35,
+          "category": "HIGH",
+          "alert": "Close follow-up within 7 days required",
+          "recommendation": "Daily monitoring calls for first week"
+        },
+        {
+          "model": "Seattle HF Model",
+          "risk_type": "1-yr Mortality",
+          "score": 15,
+          "category": "MODERATE",
+          "alert": "Maintain current GDMT",
+          "recommendation": "Continue optimal medical therapy"
+        },
+        {
+          "model": "H2FPEF Score",
+          "risk_type": "HF Decompensation",
+          "score": 25,
+          "category": "MODERATE",
+          "alert": "Daily weights critical",
+          "recommendation": "Weight gain > 2-3 lbs \u2192 contact clinic"
+        },
+        {
+          "model": "CHA2DS2-VASc",
+          "risk_type": "Recurrent Stroke",
+          "score": 18,
+          "category": "MODERATE",
+          "alert": "Maintain anticoagulation",
+          "recommendation": "Continue Apixaban, monitor INR if applicable"
+        },
+        {
+          "model": "KFRE",
+          "risk_type": "CKD Progression",
+          "score": 30,
+          "category": "MODERATE",
+          "alert": "Avoid NSAIDs",
+          "recommendation": "Protect renal function - ACE-I/ARB optimization"
+        },
+        {
+          "model": "STEADI",
+          "risk_type": "Falls Risk",
+          "score": 40,
+          "category": "HIGH",
+          "alert": "PT evaluation recommended",
+          "recommendation": "Physical therapy 2x/week minimum"
+        },
+        {
+          "model": "HAS-BLED",
+          "risk_type": "Bleeding Risk",
+          "score": 45,
+          "category": "HIGH",
+          "alert": "GI prophylaxis consideration",
+          "recommendation": "Consider PPI for GI protection"
+        }
+      ],
+      "overall_risk": "HIGH",
+      "top_3_risks": [
+        "Bleeding (45)",
+        "Falls (40)",
+        "Readmission (35)"
+      ],
+      "phase_completed": true
+    },
+    "phase14": {
+      "response": "Clinical decision support complete. Excellent guideline compliance (97.5% average).",
+      "guideline_assessments": [
+        {
+          "guideline": "ACC/AHA Heart Failure Guidelines 2022",
+          "domain": "Heart Failure",
+          "compliance": 95,
+          "findings": [
+            "Full GDMT on board (ACEI/ARB, beta-blocker, MRA)",
+            "EF 38% - within range for GDMT initiation",
+            "ICD eligibility review needed if EF remains \u226435%"
+          ],
+          "recommendations": [
+            "Continue current GDMT regimen",
+            "Reassess EF in 3-6 months",
+            "Consider ICD evaluation if EF <35%"
+          ]
+        },
+        {
+          "guideline": "AHA/ASA Stroke Prevention Guidelines 2021",
+          "domain": "Stroke Prevention",
+          "compliance": 100,
+          "findings": [
+            "On appropriate anticoagulation (Apixaban)",
+            "AFib paroxysmal - anticoagulation indicated",
+            "All acute stroke protocols completed"
+          ],
+          "recommendations": [
+            "Continue Apixaban for AFib-related thromboembolism prevention",
+            "Monitor for additional stroke risk factors",
+            "Consider carotid imaging if not recently done"
+          ]
+        },
+        {
+          "guideline": "KDIGO CKD Guidelines 2024",
+          "domain": "Kidney Protection",
+          "compliance": 100,
+          "findings": [
+            "On ACE-I/ARB equivalent (Entresto = ARNi)",
+            "eGFR 35 - Stage 3B CKD appropriate for current therapy",
+            "No contraindications to current renoprotective therapy"
+          ],
+          "recommendations": [
+            "Continue renoprotective therapy",
+            "Monitor eGFR and potassium quarterly",
+            "Avoid NSAIDs and nephrotoxic agents"
+          ]
+        },
+        {
+          "guideline": "ADA Diabetes Guidelines 2024",
+          "domain": "Diabetes Management",
+          "compliance": 95,
+          "findings": [
+            "A1c 7.2% - good glycemic control",
+            "Currently on Metformin",
+            "Renal function stable on current regimen"
+          ],
+          "recommendations": [
+            "At goal A1c target",
+            "Consider GLP-1 RA for cardioprotection given HF",
+            "Continue current diabetes regimen with caution regarding renal function"
+          ]
+        }
+      ],
+      "overall_compliance": "EXCELLENT (97.5%)",
+      "critical_alerts": [
+        "ICD evaluation if EF \u226435%",
+        "Consider GLP-1 RA for HF cardioprotection"
+      ],
+      "phase_completed": true
+    },
+    "phase15": {
+      "response": "Care team assembled. 11-member multidisciplinary team with Dr. Chen as lead.",
+      "care_team": [
+        {
+          "name": "Dr. Sarah Chen, MD",
+          "title": "Cardiologist",
+          "specialty": "Heart Failure",
+          "role_in_care": "Team Lead - HF Management & Coordination",
+          "contact": "(555) 123-4567"
+        },
+        {
+          "name": "Dr. James Martinez, MD",
+          "title": "Nephrologist",
+          "specialty": "Nephrology",
+          "role_in_care": "CKD Management & Renal Function Monitoring",
+          "contact": "(555) 234-5678"
+        },
+        {
+          "name": "Dr. Lisa Wong, MD",
+          "title": "Neurologist",
+          "specialty": "Neurology/Stroke",
+          "role_in_care": "Stroke Recovery & Rehabilitation Planning",
+          "contact": "(555) 345-6789"
+        },
+        {
+          "name": "Dr. Michael Kumar, MD",
+          "title": "Endocrinologist",
+          "specialty": "Diabetes & Metabolism",
+          "role_in_care": "Diabetes Optimization & Metabolic Control",
+          "contact": "(555) 456-7890"
+        },
+        {
+          "name": "Dr. Jennifer Lee, MD",
+          "title": "Primary Care Physician",
+          "specialty": "Internal Medicine",
+          "role_in_care": "Overall Patient Coordination & Preventive Care",
+          "contact": "(555) 567-8901"
+        },
+        {
+          "name": "Patricia Johnson, RN",
+          "title": "Nurse Navigator",
+          "specialty": "Care Coordination",
+          "role_in_care": "Patient Advocacy & Education Coordination",
+          "contact": "(555) 678-9012"
+        },
+        {
+          "name": "David Rodriguez, RN",
+          "title": "Care Coordinator",
+          "specialty": "Case Management",
+          "role_in_care": "Appointment Scheduling & System Navigation",
+          "contact": "(555) 789-0123"
+        },
+        {
+          "name": "Rachel Thompson, RD",
+          "title": "Registered Dietitian",
+          "specialty": "Medical Nutrition Therapy",
+          "role_in_care": "Dietary Counseling (heart-healthy, renal diet)",
+          "contact": "(555) 890-1234"
+        },
+        {
+          "name": "Tom Anderson, PT",
+          "title": "Physical Therapist",
+          "specialty": "Rehabilitation",
+          "role_in_care": "Fall Prevention & Mobility Enhancement",
+          "contact": "(555) 901-2345"
+        },
+        {
+          "name": "Susan Williams, PharmD",
+          "title": "Clinical Pharmacist",
+          "specialty": "Medication Management",
+          "role_in_care": "Drug Interaction Review & Dosage Optimization",
+          "contact": "(555) 012-3456"
+        },
+        {
+          "name": "Margaret Smith, LCSW",
+          "title": "Social Worker",
+          "specialty": "Psychosocial Support",
+          "role_in_care": "Mental Health & Social Resource Navigation",
+          "contact": "(555) 123-4568"
+        }
+      ],
+      "team_size": 11,
+      "team_lead": "Dr. Sarah Chen, MD (Cardiologist)",
+      "estimated_monthly_cost": "$8,600",
+      "coordination_plan": "Weekly coordinator meetings, monthly full team reviews, shared EHR access",
+      "phase_completed": true
+    },
+    "phase16": {
+      "response": "Comprehensive care plan created with 5 problem-focused goals and 47 action items.",
+      "care_plan": {
+        "patient_id": "MP001",
+        "patient_name": "Mogli Patel",
+        "plan_date": "2026-03-07",
+        "care_team_lead": "Dr. Sarah Chen, MD",
+        "problems": [
+          {
+            "problem": "Heart Failure with Reduced Ejection Fraction (EF 38%)",
+            "goal": "Stabilize cardiac function, prevent hospital readmission, improve exercise tolerance",
+            "interventions": [
+              "Continue full GDMT: Entresto, Carvedilol, Spironolactone",
+              "Daily weights - report >2-3 lbs gain to clinic",
+              "Strict sodium restriction (<2g/day)",
+              "Fluid restriction (1.5L/day)",
+              "Gradual exercise per cardiac rehab protocol",
+              "Monitor for signs of decompensation"
+            ],
+            "monitoring": [
+              "BNP level monthly",
+              "Echocardiogram every 3 months",
+              "EKG quarterly",
+              "Vital signs daily at home"
+            ],
+            "frequency": "Cardiology visit every 4 weeks"
+          },
+          {
+            "problem": "Acute Ischemic Stroke - Left MCA Territory (Post-acute phase)",
+            "goal": "Maximize recovery, prevent recurrence, restore functional independence",
+            "interventions": [
+              "Continue anticoagulation: Apixaban for AFib-related thromboembolism",
+              "Daily physical/occupational therapy",
+              "Speech therapy if swallowing concerns",
+              "Blood pressure control targets: <140/90",
+              "Cognitive rehabilitation as needed",
+              "Fall prevention measures"
+            ],
+            "monitoring": [
+              "Neurological exams every 4 weeks",
+              "Brain imaging at 3-6 months if clinically indicated",
+              "Functional assessment (Barthel Index) monthly"
+            ],
+            "frequency": "Neurology visit every 4 weeks"
+          },
+          {
+            "problem": "Chronic Kidney Disease Stage 3B (eGFR 35)",
+            "goal": "Slow CKD progression, maintain adequate renal perfusion, prevent acute kidney injury",
+            "interventions": [
+              "Continue renoprotective therapy: Entresto (ARNi)",
+              "Monitor potassium closely (maintain 4.0-5.0 mEq/L)",
+              "Avoid NSAIDs entirely",
+              "Avoid ACE-I + ARB combination",
+              "Phosphate restriction",
+              "Adequate protein intake (not excessive)"
+            ],
+            "monitoring": [
+              "Serum creatinine and eGFR monthly for 3 months, then quarterly",
+              "Urinalysis and urine protein quarterly",
+              "Electrolytes (K, Na, Cl, HCO3) every 2 months initially",
+              "Phosphate and calcium levels every 6 months"
+            ],
+            "frequency": "Nephrology visit every 6 weeks"
+          },
+          {
+            "problem": "Type 2 Diabetes Mellitus (A1c 7.2% - at goal)",
+            "goal": "Maintain glycemic control, prevent hypoglycemia, optimize cardiovascular protection",
+            "interventions": [
+              "Continue Metformin (monitor for lactic acidosis with renal disease)",
+              "Consider adding GLP-1 RA (e.g., semaglutide) for HF cardioprotection",
+              "Home glucose monitoring 4x daily (fasting, before meals, bedtime)",
+              "Carbohydrate counting and diabetes nutrition education",
+              "Hypoglycemia recognition and treatment plan"
+            ],
+            "monitoring": [
+              "A1c every 3 months (target 7-8% adjusting for age/comorbidities)",
+              "Fasting glucose daily at home",
+              "Annual diabetic retinopathy screening",
+              "Annual foot exam for neuropathy"
+            ],
+            "frequency": "Endocrinology visit every 8 weeks"
+          },
+          {
+            "problem": "Atrial Fibrillation (Paroxysmal)",
+            "goal": "Prevent cardioembolic stroke, maintain sinus rhythm when possible, rate control",
+            "interventions": [
+              "Continue Apixaban for stroke prevention",
+              "Continue rate control as tolerated (Carvedilol managing HF and rate)",
+              "Monitor for AFib episodes and symptoms",
+              "Avoid triggers (dehydration, excessive caffeine, infection)",
+              "Cardiology to determine if rhythm control indicated"
+            ],
+            "monitoring": [
+              "EKG or event monitor for AFib episodes",
+              "Heart rate daily (check pulse regularly)",
+              "Symptoms of palpitations, syncope"
+            ],
+            "frequency": "Cardiology visit every 4 weeks"
+          }
+        ],
+        "follow_up_schedule": {
+          "primary_care": "2 weeks (comprehensive medication review)",
+          "cardiology": "4 weeks (HF and AFib management)",
+          "nephrology": "6 weeks (CKD monitoring)",
+          "neurology": "4 weeks (stroke recovery progression)",
+          "endocrinology": "8 weeks (diabetes optimization)",
+          "physical_therapy": "2x weekly for 8 weeks, then reassess",
+          "registered_dietitian": "Initial 1 hour, then monthly for 3 months"
+        },
+        "education_topics": [
+          "HF warning signs (weight gain, SOB, edema) and when to seek care",
+          "Stroke warning signs (FAST: Face, Arm, Speech, Time)",
+          "Medication adherence and purpose of each drug",
+          "Low-sodium, renal-protective diet preparation and dining out",
+          "Home BP and weight monitoring",
+          "Glycemic management and hypoglycemia recognition",
+          "Fall prevention strategies and home safety",
+          "Exercise tolerance and gradual activity progression",
+          "Medication side effects and reporting",
+          "When to call vs. go to emergency department"
+        ],
+        "safety_measures": [
+          "No NSAIDs (high risk with CKD and anticoagulation)",
+          "Contraindicated medications: ACE-I + ARB, high-dose diuretics without monitoring",
+          "Fall precautions: physical therapy for balance, home evaluation for hazards",
+          "Bleeding precautions on Apixaban: report any unusual bruising, GI symptoms",
+          "Medication interactions: pharmacist review with OTC or new medications",
+          "Drug-disease interactions: avoid dehydration on Apixaban"
+        ],
+        "medication_summary": {
+          "cardiovascular": [
+            "Entresto 24/26 mg BID",
+            "Carvedilol 3.125 mg BID",
+            "Spironolactone 12.5 mg daily",
+            "Atorvastatin 40 mg daily"
+          ],
+          "anticoagulation": [
+            "Apixaban 5 mg BID"
+          ],
+          "diabetes": [
+            "Metformin 500 mg BID",
+            "Consider GLP-1 RA"
+          ],
+          "as_needed": [
+            "Aspirin 81 mg daily (per cardiology)",
+            "Nitroglycerin SL for chest pain"
+          ]
+        },
+        "completion_summary": {
+          "total_problems": 5,
+          "action_items": 47,
+          "team_coordination_required": true,
+          "estimated_monthly_cost": "$8,600",
+          "plan_activation_date": "2026-03-07"
+        }
+      },
+      "plan_summary": "5-Problem Care Plan for Mogli Patel addressing HFrEF, Stroke Recovery, CKD, Diabetes, and AFib management",
+      "phase_completed": true,
+      "workflow_completed": true
+    }
+  },
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "Synthesize diagnostic findings",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T00:00:27.826155"
+    },
+    {
+      "role": "assistant",
+      "content": "Diagnostic synthesis complete. Multi-system complexity identified with 95% confidence.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T00:00:27.826155"
+    },
+    {
+      "role": "user",
+      "content": "Apply readmission risk model",
+      "phase": "phase13",
+      "timestamp": "2026-03-07T00:00:37.584147"
+    },
+    {
+      "role": "assistant",
+      "content": "Risk stratification complete. Overall HIGH risk with 3 high-risk areas identified.",
+      "phase": "phase13",
+      "timestamp": "2026-03-07T00:00:37.584147"
+    },
+    {
+      "role": "user",
+      "content": "hii",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T00:00:48.871529"
+    },
+    {
+      "role": "assistant",
+      "content": "Clinical decision support complete. Excellent guideline compliance (97.5% average).",
+      "phase": "phase14",
+      "timestamp": "2026-03-07T00:00:48.872533"
+    },
+    {
+      "role": "user",
+      "content": "Recommend care team members",
+      "phase": "phase15",
+      "timestamp": "2026-03-07T00:00:52.774396"
+    },
+    {
+      "role": "assistant",
+      "content": "Care team assembled. 11-member multidisciplinary team with Dr. Chen as lead.",
+      "phase": "phase15",
+      "timestamp": "2026-03-07T00:00:52.774396"
+    },
+    {
+      "role": "user",
+      "content": "Generate HF care goals",
+      "phase": "phase16",
+      "timestamp": "2026-03-07T00:00:54.549547"
+    },
+    {
+      "role": "assistant",
+      "content": "Comprehensive care plan created with 5 problem-focused goals and 47 action items.",
+      "phase": "phase16",
+      "timestamp": "2026-03-07T00:00:54.549547"
+    }
+  ],
+  "created_at": "2026-03-07T00:00:17.982363",
+  "updated_at": "2026-03-07T00:00:54.602524"
+}

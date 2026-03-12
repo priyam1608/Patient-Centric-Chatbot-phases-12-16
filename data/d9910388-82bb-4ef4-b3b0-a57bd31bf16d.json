@@ -1,0 +1,78 @@
+{
+  "state_id": "d9910388-82bb-4ef4-b3b0-a57bd31bf16d",
+  "current_phase": "phase12",
+  "completed_phases": [
+    "phase12"
+  ],
+  "patient_profile": {
+    "patient_id": "MP001",
+    "name": "Mogli Patel",
+    "age": 62,
+    "gender": "M",
+    "mrn": "MP001"
+  },
+  "clinical_data": {},
+  "phase_outputs": {
+    "phase12": {
+      "response": "```json\n{\n    \"primary_diagnosis\": \"Heart Failure with reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2 and Cardioembolic Stroke\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\"\n}\n```\n\n**Diagnostic Synthesis for Mogli Patel:**\n\n1.  **Clinical Picture:** The patient presents a complex interplay of cardiovascular and renal dysfunction. The primary driver is HFrEF (EF 38%) and Atrial Fibrillation, which likely precipitated the Left MCA stroke. The elevated BNP (425) and Cr (1.85) suggest a state of chronic compensation with underlying Cardiorenal Syndrome Type 2.\n2.  **Disease Interactions:**\n    *   **AFib & Stroke:** AFib serves as the likely embolic source for the Left MCA infarct.\n    *   **HFrEF & CKD:** Reduced cardiac output and venous congestion are driving the eGFR decline (Cardiorenal Syndrome).\n    *   **T2DM & CKD:** Diabetes acts as a secondary driver for nephropathy and accelerates vascular stiffening.\n    *   **Medication Management:** The use of Entresto and Spironolactone requires vigilant monitoring of Potassium (currently 4.8) and Creatinine due to the Stage 3B CKD.\n3.  **Differentials:**\n    *   Acute Decompensated Heart Failure (less likely given normal Troponin and stable BNP).\n    *   Diabetic Nephropathy (contributing to, but not solely responsible for, CKD).\n    *   Vascular Dementia (secondary to stroke and chronic hypoperfusion).\n4.  **Complexity Score:** **High**. The patient requires multi-specialty coordination (Cardiology, Neurology, Nephrology, Endocrinology) and has a narrow therapeutic window for GDMT titration due to renal impairment.",
+      "findings": {
+        "primary_diagnosis": "Heart Failure with reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2 and Cardioembolic Stroke",
+        "diagnostic_confidence": 95,
+        "affected_systems": 4,
+        "disease_interactions": 4,
+        "complexity_category": "High",
+        "complexity_score": 85,
+        "differential_diagnoses": [
+          "Cardiorenal syndrome Type 2",
+          "Cardioembolic vs atherosclerotic stroke etiology",
+          "Medication-induced kidney injury (ruled out)"
+        ]
+      },
+      "phase_completed": false
+    },
+    "phase13": {},
+    "phase14": {},
+    "phase15": {},
+    "phase16": {}
+  },
+  "chat_history": [
+    {
+      "role": "user",
+      "content": "Calculate complexity score",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T13:25:16.238304"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"primary_diagnosis\": \"Heart Failure with reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome and Cardioembolic Stroke\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\"\n}\n```",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T13:25:23.236911"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T13:25:30.169119"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having trouble processing your request right now. Please try again.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T13:25:33.402197"
+    },
+    {
+      "role": "user",
+      "content": "hello",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T13:25:38.413479"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n    \"primary_diagnosis\": \"Heart Failure with reduced Ejection Fraction (HFrEF) complicated by Cardiorenal Syndrome Type 2 and Cardioembolic Stroke\",\n    \"diagnostic_confidence\": 95,\n    \"affected_systems\": 4,\n    \"disease_interactions\": 4,\n    \"complexity_category\": \"High\"\n}\n```\n\n**Diagnostic Synthesis for Mogli Patel:**\n\n1.  **Clinical Picture:** The patient presents a complex interplay of cardiovascular and renal dysfunction. The primary driver is HFrEF (EF 38%) and Atrial Fibrillation, which likely precipitated the Left MCA stroke. The elevated BNP (425) and Cr (1.85) suggest a state of chronic compensation with underlying Cardiorenal Syndrome Type 2.\n2.  **Disease Interactions:**\n    *   **AFib & Stroke:** AFib serves as the likely embolic source for the Left MCA infarct.\n    *   **HFrEF & CKD:** Reduced cardiac output and venous congestion are driving the eGFR decline (Cardiorenal Syndrome).\n    *   **T2DM & CKD:** Diabetes acts as a secondary driver for nephropathy and accelerates vascular stiffening.\n    *   **Medication Management:** The use of Entresto and Spironolactone requires vigilant monitoring of Potassium (currently 4.8) and Creatinine due to the Stage 3B CKD.\n3.  **Differentials:**\n    *   Acute Decompensated Heart Failure (less likely given normal Troponin and stable BNP).\n    *   Diabetic Nephropathy (contributing to, but not solely responsible for, CKD).\n    *   Vascular Dementia (secondary to stroke and chronic hypoperfusion).\n4.  **Complexity Score:** **High**. The patient requires multi-specialty coordination (Cardiology, Neurology, Nephrology, Endocrinology) and has a narrow therapeutic window for GDMT titration due to renal impairment.",
+      "phase": "phase12",
+      "timestamp": "2026-03-07T13:25:45.110967"
+    }
+  ],
+  "created_at": "2026-03-07T13:24:54.930738",
+  "updated_at": "2026-03-07T13:25:52.910187"
+}
